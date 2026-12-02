@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Práctica de formularios HTML</title>
+        
+    <link rel="stylesheet" href="complemento.css"></head>
+    <body><main><a href="../../index.html">← Volver al portafolio</a>
+        <h1>Ejemplos formularios</h1><p>Práctica de campos HTML. Completa los campos para probar la validación del navegador. Usa datos ficticios: esta demostración no envía ni guarda información.</p>
+
+        <!-- action: define qué y dónde se envía la información del formulario -->
+        <!-- method: define el método de envío de la información del formulario -->
+        <form action="#" method="get">
+            
+            <label for="nombre">Nombre completo</label><br>
+            <input type="text" id="nombre" name="nombre" required minlength="3"><br><br>
+
+            <label for="direccion">Dirección</label><br>
+            <input type="text" id="direccion" name="direccion"><br><br>
+
+            <label for="telefono">Teléfono</label><br>
+            <input type="tel" id="telefono" name="telefono"><br><br>
+
+            <label for="descripcion">Descripción</label><br>
+            <textarea name="descripcion" id="descripcion"></textarea><br><br>
+
+            <label for="estado_civil">Estado civil</label><br>
+            <select name="estado_civil" id="estado_civil">
+                <option value="soltero">Soltero</option>
+                <option value="casado">Casado</option>
+                <option value="divorciado">Divorciado</option>
+                <option value="viudo">Viudo</option>
+            </select><br><br>
+
+            <!-- Todos los tipos de inputs -->
+
+            <label for="password">Input de tipo password</label><br>
+            <input type="password" id="password" name="password"><br><br>
+
+            <label for="email">Input de tipo email</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="numero">Input de tipo number</label><br>
+            <input type="number" id="numero" name="numero" min="0"><br><br>
+
+            <label for="tel_input">Input Tel</label><br>
+            <input type="tel" id="tel_input" name="tel_input"><br><br>
+
+            <label for="url">URL</label><br>
+            <input type="url" id="url" name="url"><br><br>
+
+            <label for="search">Search</label><br>
+            <input type="search" id="search" name="search"><br><br>
+
+            <label for="date">Date</label><br>
+            <input type="date" id="date" name="date"><br><br>
+
+            <label for="time">Time</label><br>
+            <input type="time" id="time" name="time"><br><br>
+
+            <label for="datetime_local">Datetime local</label><br>
+            <input type="datetime-local" id="datetime_local" name="datetime_local"><br><br>
+
+            <label for="month">Month</label><br>
+            <input type="month" id="month" name="month"><br><br>
+
+            <label for="week">Week</label><br>
+            <input type="week" id="week" name="week"><br><br>
+
+            <label for="radio">Radio</label><br>
+            <input type="radio" id="radio" name="radio"><br><br>
+
+            <label for="checkbox">Checkbox</label><br>
+            <input type="checkbox" id="checkbox" name="checkbox"><br><br>
+
+            <label for="file">File</label><br>
+            <input type="file" id="file" name="file"><br><br>
+
+            <label for="color">Color</label><br>
+            <input type="color" id="color" name="color"><br><br>
+
+            <label for="range">Range</label><br>
+            <input type="range" id="range" name="range"><br><br>
+
+            <p>Un campo hidden conserva un valor sin mostrar un control.</p>
+            <input type="hidden" id="hidden" name="hidden" value="practica-u2"><br><br>
+
+            <label for="button">Button</label><br>
+            <input type="button" id="button" value="Boton"><br><br>
+
+            <label for="image">Image</label><br>
+            <input type="image" id="image" src="enviar.svg" alt="Enviar formulario de prueba" width="140" height="44"><br><br>
+
+            <!-- Botones de envio al final -->
+            <input type="reset" value="Nuevo">
+            <input type="submit" value="Registrar">
+
+        </form><output id="respuesta" aria-live="polite">Aquí aparecerá el resultado de la prueba.</output><script src="practica.js"></script>
+    </main></body>
+</html>

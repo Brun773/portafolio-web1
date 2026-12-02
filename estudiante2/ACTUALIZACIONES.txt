@@ -1,0 +1,6 @@
+Actualización del portafolio: 2 de diciembre de 2026.
+U1: se incorporan los tres PDF originales entregados por el estudiante, sin modificar su contenido.
+U2: se completan formulario, tabla de selectores y modelo de cajas. Las capturas actuales muestran la versión completada para el portafolio.
+Los originales de U2 se conservan fuera del sitio en tmp/respaldo-u2-antes-completar.
+WEB.zip está truncado: su contenido original no se ha recuperado ni se ha inventado.
+Publicación: se retira la captura de terminal de Fossil del PDF de alternativas por posible exposición de una credencial local. El PDF original sigue en Descargas.

@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Página sobre el FC Barcelona" />
+    <title>FC Barcelona · Més que un club</title>
+    <!-- Bootstrap LOCAL -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      :root {
+        --blaugrana-azul: #004d98;
+        --blaugrana-grana: #a50044;
+        --blaugrana-dorado: #edbb00;
+      }
+
+      /* Fondo de TODA la página con el degradado de "Més que un club" */
+      body {
+        background: linear-gradient(135deg, var(--blaugrana-azul) 0%, var(--blaugrana-grana) 100%);
+        background-attachment: fixed;
+        min-height: 100vh;
+        color: #fff;
+      }
+
+      /* Barra superior */
+      .navbar-barca {
+        background-color: rgba(0, 0, 0, 0.25);
+        border-bottom: 4px solid var(--blaugrana-dorado);
+      }
+
+      /* Portada y galería transparentes para que se vea el fondo */
+      .hero-barca,
+      .album {
+        background: transparent;
+      }
+      .hero-barca .lead {
+        color: #f1f1f1;
+      }
+
+      /* Tarjetas */
+      .card {
+        border: 0;
+        border-top: 5px solid var(--blaugrana-dorado);
+        color: #212529;
+      }
+      .card-img-top {
+        height: 225px;
+        object-fit: cover;
+      }
+      .card-title {
+        color: var(--blaugrana-grana);
+        font-weight: 700;
+      }
+
+      /* Botones */
+      .btn-barca {
+        background-color: var(--blaugrana-dorado);
+        border-color: var(--blaugrana-dorado);
+        color: #1a1a1a;
+        font-weight: 600;
+      }
+      .btn-barca:hover {
+        background-color: #d4a600;
+        border-color: #d4a600;
+        color: #1a1a1a;
+      }
+      .btn-outline-barca {
+        border-color: var(--blaugrana-azul);
+        color: var(--blaugrana-azul);
+      }
+      .btn-outline-barca:hover {
+        background-color: var(--blaugrana-azul);
+        color: #fff;
+      }
+
+      /* Pie de página */
+      .footer-barca {
+        background-color: rgba(0, 0, 0, 0.25);
+        color: #fff;
+        border-top: 4px solid var(--blaugrana-dorado);
+      }
+      .footer-barca a {
+        color: var(--blaugrana-dorado);
+      }
+    </style>
+  </head>
+  <body>
+    <header data-bs-theme="dark">
+      <div class="collapse text-bg-dark" id="navbarHeader">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-8 col-md-7 py-4">
+              <h4>Sobre el club</h4>
+              <p class="text-body-secondary">
+                El Fútbol Club Barcelona fue fundado en 1899 y es uno de los
+                clubes más importantes del mundo. Su lema, "Més que un club",
+                refleja su identidad cultural y social en Cataluña.
+              </p>
+            </div>
+            <div class="col-sm-4 offset-md-1 py-4">
+              <h4>Contacto</h4>
+              <ul class="list-unstyled">
+                <li><a href="#" class="text-white">Seguir en X</a></li>
+                <li><a href="#" class="text-white">Me gusta en Facebook</a></li>
+                <li><a href="#" class="text-white">Escríbeme</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="navbar navbar-dark navbar-barca shadow-sm">
+        <div class="container">
+          <a href="#" class="navbar-brand d-flex align-items-center">
+            <img src="img/escudo.png" alt="Escudo FC Barcelona" width="30" height="30" class="me-2" />
+            <strong>FC Barcelona</strong>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarHeader"
+            aria-controls="navbarHeader"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-barca py-5 text-center">
+        <div class="container">
+          <div class="row py-lg-5">
+            <div class="col-lg-6 col-md-8 mx-auto">
+              <h1 class="fw-bold">Més que un club</h1>
+              <p class="lead">
+                Descubre la historia, el estadio, la cantera y los títulos del
+                Fútbol Club Barcelona, el club blaugrana que ha marcado al
+                fútbol mundial.
+              </p>
+              <p>
+                <a href="#galeria" class="btn btn-barca my-2">Conocer el club</a>
+                <a href="#" class="btn btn-outline-light my-2">Ver más</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="album py-5" id="galeria">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <div class="col">
+              <div class="card shadow">
+                <img src="img/foto1.jpg" class="card-img-top" alt="Historia del FC Barcelona" />
+                <div class="card-body">
+                  <h5 class="card-title">Historia</h5>
+                  <p class="card-text">
+                    Fundado el 29 de noviembre de 1899 por Joan Gamper junto a
+                    un grupo de jugadores suizos, ingleses y catalanes.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-barca">Ver</button>
+                      <button type="button" class="btn btn-sm btn-outline-barca">Más info</button>
+                    </div>
+                    <small class="text-body-secondary">1899</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card shadow">
+                <img src="img/foto2.jpg" class="card-img-top" alt="Estadio Camp Nou" />
+                <div class="card-body">
+                  <h5 class="card-title">El Camp Nou</h5>
+                  <p class="card-text">
+                    El estadio del club es uno de los más grandes de Europa y el
+                    escenario de las noches más recordadas del barcelonismo.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-barca">Ver</button>
+                      <button type="button" class="btn btn-sm btn-outline-barca">Más info</button>
+                    </div>
+                    <small class="text-body-secondary">Estadio</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card shadow">
+                <img src="img/foto3.jpg" class="card-img-top" alt="La Masia" />
+                <div class="card-body">
+                  <h5 class="card-title">La Masia</h5>
+                  <p class="card-text">
+                    La academia del club, donde se formaron jugadores como Xavi,
+                    Iniesta, Puyol y Messi.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-barca">Ver</button>
+                      <button type="button" class="btn btn-sm btn-outline-barca">Más info</button>
+                    </div>
+                    <small class="text-body-secondary">Cantera</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card shadow">
+                <img src="img/foto4.jpg" class="card-img-top" alt="Champions League" />
+                <div class="card-body">
+                  <h5 class="card-title">Champions League</h5>
+                  <p class="card-text">
+                    El club ha ganado cinco Copas de Europa: 1992, 2006, 2009,
+                    2011 y 2015.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-barca">Ver</button>
+                      <button type="button" class="btn btn-sm btn-outline-barca">Más info</button>
+                    </div>
+                    <small class="text-body-secondary">5 títulos</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card shadow">
+                <img src="img/foto5.jpg" class="card-img-top" alt="Leyendas del club" />
+                <div class="card-body">
+                  <h5 class="card-title">Leyendas</h5>
+                  <p class="card-text">
+                    Johan Cruyff, Ronaldinho, Xavi, Iniesta y Lionel Messi son
+                    parte de la historia dorada del club.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-barca">Ver</button>
+                      <button type="button" class="btn btn-sm btn-outline-barca">Más info</button>
+                    </div>
+                    <small class="text-body-secondary">Historia</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card shadow">
+                <img src="img/foto6.jpg" class="card-img-top" alt="Afición culé" />
+                <div class="card-body">
+                  <h5 class="card-title">La afición culé</h5>
+                  <p class="card-text">
+                    Millones de seguidores en todo el mundo cantan el himno
+                    "Cant del Barça" en cada partido.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-barca">Ver</button>
+                      <button type="button" class="btn btn-sm btn-outline-barca">Más info</button>
+                    </div>
+                    <small class="text-body-secondary">Hinchada</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer-barca py-5">
+      <div class="container">
+        <p class="float-end mb-1"><a href="#">Volver arriba</a></p>
+        <p class="mb-1">
+          Página sobre el FC Barcelona, adaptada del ejemplo Album de Bootstrap v5.3.
+        </p>
+        <p class="mb-0">Trabajo de la Unidad 3 · Bootstrap examples</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS LOCAL -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

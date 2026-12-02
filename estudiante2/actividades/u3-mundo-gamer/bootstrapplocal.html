@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mundo Gamer</title>
+    <!-- Bootstrap 5.3.8 local -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+      :root { --fondo: #12121c; --panel: #1d1d2e; --neon: #19e6a8; --violeta: #7c5cff; }
+      body { background: var(--fondo); color: #e8e8f2; }
+      .bg-panel { background-color: var(--panel) !important; }
+      .btn-neon { background-color: var(--neon); border-color: var(--neon); color: #0b0b12; font-weight: 600; }
+      .btn-neon:hover { background-color: #12c28e; border-color: #12c28e; color: #0b0b12; }
+      .carousel-item img { height: 460px; object-fit: cover; }
+      .card { background-color: var(--panel); border: 1px solid #2c2c44; color: #e8e8f2; }
+      .card-title { color: var(--neon); }
+      .form-control, .form-select { background-color: var(--panel); border-color: #2c2c44; color: #e8e8f2; }
+      .form-control:focus, .form-select:focus { background-color: var(--panel); color: #e8e8f2; border-color: var(--neon); box-shadow: 0 0 0 .2rem rgba(25,230,168,.25); }
+      .navbar-brand { color: var(--neon) !important; }
+      .nav-link:hover, .nav-link.active { color: var(--neon) !important; }
+      footer a { color: var(--neon); text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+      @media (max-width: 576px) { .carousel-item img { height: 260px; } }
+    </style>
+  </head>
+  <body>
+
+    <!-- ENCABEZADO + NAVBAR (menú con 5 opciones) -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-panel">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#inicio">Mundo Gamer</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                  aria-expanded="false" aria-label="Mostrar menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="#carrusel">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="#datos">Datos gamer</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+              <li class="nav-item"><a class="nav-link" href="#pie">Acerca de</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- PRESENTACIÓN -->
+      <section id="inicio" class="container py-5 text-center">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8">
+            <h1 class="display-5 fw-bold">El mundo de los videojuegos</h1>
+            <p class="lead">De las salas de arcade a los juegos en la nube: así evolucionó
+              una de las industrias de entretenimiento más grandes del planeta.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARRUSEL (5 imágenes locales) -->
+      <section id="carrusel" class="container pb-5">
+        <div id="carruselGamer" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselGamer" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+            <button type="button" data-bs-target="#carruselGamer" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+            <button type="button" data-bs-target="#carruselGamer" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+            <button type="button" data-bs-target="#carruselGamer" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+            <button type="button" data-bs-target="#carruselGamer" data-bs-slide-to="4" aria-label="Imagen 5"></button>
+          </div>
+          <div class="carousel-inner rounded">
+            <figure class="carousel-item active m-0">
+              <img src="img/juegoq.jpg" class="d-block w-100" alt="Máquinas arcade clásicas">
+              <figcaption class="carousel-caption d-none d-md-block"><h2 class="h4">La era arcade</h2></figcaption>
+            </figure>
+            <figure class="carousel-item m-0">
+              <img src="img/juego2.jpg" class="d-block w-100" alt="Consolas retro">
+              <figcaption class="carousel-caption d-none d-md-block"><h2 class="h4">Consolas retro</h2></figcaption>
+            </figure>
+            <figure class="carousel-item m-0">
+              <img src="img/juego3.webp" class="d-block w-100" alt="Computadora gamer con teclado y mouse">
+              <figcaption class="carousel-caption d-none d-md-block"><h2 class="h4">Gaming en PC</h2></figcaption>
+            </figure>
+            <figure class="carousel-item m-0">
+              <img src="img/juego4.jpg" class="d-block w-100" alt="Torneo de esports con público">
+              <figcaption class="carousel-caption d-none d-md-block"><h2 class="h4">Torneos de esports</h2></figcaption>
+            </figure>
+            <figure class="carousel-item m-0">
+              <img src="img/juego5.jpg" class="d-block w-100" alt="Persona jugando con un celular">
+              <figcaption class="carousel-caption d-none d-md-block"><h2 class="h4">Juegos móviles</h2></figcaption>
+            </figure>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselGamer" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselGamer" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 6 CARDS CON DATOS DIFERENTES (sistema de grillas) -->
+      <section id="datos" class="container pb-5">
+        <h2 class="text-center mb-4">Datos sobre los videojuegos</h2>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">Historia</h3>
+                <p class="card-text">Los primeros videojuegos comerciales aparecieron en los años 70, con títulos como Pong en las salas arcade.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">Géneros</h3>
+                <p class="card-text">Acción, aventura, rol (RPG), estrategia, deportes, carreras y puzles son algunos de los géneros más populares.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">Plataformas</h3>
+                <p class="card-text">Se juega en consolas, computadoras, celulares y, cada vez más, mediante servicios en la nube.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">Industria</h3>
+                <p class="card-text">Es una de las industrias de entretenimiento más grandes, con ingresos que superan a los del cine y la música.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">Esports</h3>
+                <p class="card-text">Los videojuegos competitivos tienen ligas profesionales, equipos, patrocinadores y torneos con millones de espectadores.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">Desarrollo</h3>
+                <p class="card-text">Crear un juego requiere programadores, artistas, diseñadores, músicos y testers trabajando en equipo.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FORMULARIO DE CONTACTO -->
+      <section id="contacto" class="container pb-5">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8 col-lg-6">
+            <h2 class="text-center mb-4">Contáctanos</h2>
+            <form action="#" method="post">
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" required>
+              </div>
+              <div class="mb-3">
+                <label for="correo" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="correo" name="correo" required>
+              </div>
+              <div class="mb-3">
+                <label for="asunto" class="form-label">Asunto</label>
+                <select class="form-select" id="asunto" name="asunto">
+                  <option>Consulta general</option>
+                  <option>Recomendar un juego</option>
+                  <option>Participar en un torneo</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-neon w-100">Enviar mensaje</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="pie" class="bg-panel py-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <h2 class="h5">Enlaces sobre videojuegos</h2>
+            <ul class="list-unstyled mb-0">
+              <li><a href="https://store.steampowered.com" target="_blank" rel="noopener">Steam</a></li>
+              <li><a href="https://www.ign.com" target="_blank" rel="noopener">IGN</a></li>
+              <li><a href="https://es.wikipedia.org/wiki/Videojuego" target="_blank" rel="noopener">Videojuegos en Wikipedia</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-6">
+            <h2 class="h5">Datos del estudiante</h2>
+            <address class="mb-0">
+              <strong>Estudiante:</strong> Bruno Josue Almendras<br>
+              <strong>Materia:</strong> Programación Web I<br>
+              <strong>Universidad:</strong> Univalle
+            </address>
+          </div>
+        </div>
+        <hr>
+        <p class="text-center small mb-0">&copy; 2026 Mundo Gamer. Proyecto académico.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.8 JS local -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

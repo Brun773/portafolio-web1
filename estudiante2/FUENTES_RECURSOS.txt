@@ -1,0 +1,6 @@
+Las actividades U2, U3 y U4 provienen de los ZIP entregados por el estudiante.
+Las capturas fueron tomadas de las páginas locales incluidas en el portafolio.
+Los archivos Bootstrap se copiaron de los ejercicios originales y conservan sus avisos de licencia.
+Las imágenes externas accesibles se descargaron de las mismas URL que figuraban en los HTML originales.
+Cambios de compatibilidad: Bootstrap CDN sustituido por archivos locales; corrección de juego3.jpg a juego3.webp; WebGrupoa sin extensión habilitado como index.html; formulario sin backend marcado como demostración.
+Dos imágenes inaccesibles del material original se indican como no disponibles y no se sustituyeron por evidencia inventada.
