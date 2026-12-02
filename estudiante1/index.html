@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelson García · Estudiante 1 · Programación Web I</title>
+  <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <script src="../assets/js/portafolio.js" defer></script>
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+  <header class="barra"><nav class="container marco navline" aria-label="Principal">
+    <a class="brand" href="../index.html"><span aria-hidden="true" class="mark">&lt;/&gt;</span> Programación Web I</a>
+    <a href="../index.html#integrantes">Integrantes</a>
+  </nav></header>
+  <main id="contenido">
+    <section class="mast"><div class="container marco intro"><a class="regreso" href="../index.html">← Portafolio del grupo</a>
+      <p class="label">Estudiante 1</p><h1>Gino Nelson<br><em>García Huanacota</em></h1>
+      <p class="leadline">Estudio Ingeniería en Sistemas en Univalle. Aquí reuní mis prácticas de diseño web y programación con JavaScript.</p>
+    </div></section>
+    <section class="container marco bloque" aria-labelledby="actividades"><div class="cabecera">
+      <h2 id="actividades">Mis actividades</h2>
+      <label id="filtro" hidden>Buscar actividad <input id="buscar" class="form-control" type="search" placeholder="Título o tecnología"></label>
+    </div><div class="catalogo">
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/streetlab/index.html" aria-label="Abrir Streetlab"><img src="img/streetlab.png" width="1280" height="800" alt="Captura de la página de inicio de Streetlab"></a>
+          <div class="detalle"><p class="label">Diseño y maquetación</p><h3>Streetlab</h3><p>Catálogo de indumentaria urbana organizado en colecciones. Usé HTML y CSS para diseñar la portada, las tarjetas de productos y la navegación entre secciones.</p>
+            <a class="accion" href="actividades/streetlab/index.html">Ver actividad <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/perfil-profesional/index.html" aria-label="Abrir Perfil profesional de Mark Zuckerberg"><img src="img/perfil-profesional.png" width="1280" height="800" alt="Captura de la página de inicio de Perfil profesional de Mark Zuckerberg"></a>
+          <div class="detalle"><p class="label">Unidad 4 · JavaScript y DOM</p><h3>Perfil profesional de Mark Zuckerberg</h3><p>Biografía de seis páginas con Bootstrap. Los botones permiten cambiar textos y estilos, modificar una imagen y agregar elementos a una lista con JavaScript.</p>
+            <a class="accion" href="actividades/perfil-profesional/index.html">Ver actividad <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+    </div><p id="resultado" role="status" class="mt-3"></p></section></main>
+  <footer><div class="container marco foot"><span>Ingeniería en Sistemas · Univalle</span><span>Gestión 02/2026</span></div></footer>
+</body>
+</html>

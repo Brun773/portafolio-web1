@@ -1,0 +1,2 @@
+/* Ajustes de componentes para la tienda STREETLAB. */
+.product-card,.shoe-card{transition:transform .2s ease}.product-card:hover{transform:translateY(-3px)}
