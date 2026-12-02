@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background-color: #164e78;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #103a5a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+main {
+    padding: 30px;
+}
+
+.bienvenida {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bienvenida h2 {
+    margin-bottom: 15px;
+}
+
+.servicios h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.tarjeta h3 {
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    margin-bottom: 20px;
+}
+
+.tarjeta a {
+    display: inline-block;
+    background-color: #164e78;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tarjeta a:hover {
+    background-color: #287bb5;
+}
+
+footer {
+    text-align: center;
+    background-color: #103a5a;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+button {
+    background-color: #164e78;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #287bb5;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #164e78;
+    color: white;
+}
+
+td, th {
+    padding: 12px;
+    text-align: center;
+}
+
+/* Imagenes del servicio */
+
+.imagen-servicio {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Tarjetas de servicios */
+
+.tarjeta {
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+/* Tablas */
+
+.seccion-tabla {
+    text-align: center;
+    margin: 45px auto;
+}
+
+.seccion-tabla h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 850px;
+    background-color: white;
+}
+
+th {
+    background-color: #164e78;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Contacto */
+
+.contacto {
+    text-align: center;
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+.contacto h2 {
+    margin-bottom: 15px;
+}
+
+.contacto p {
+    margin-bottom: 20px;
+}
+
+.contacto button {
+    padding: 12px 25px;
+    background-color: #164e78;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contacto button:hover {
+    background-color: #287bb5;
+}
+
+/* Adaptacion a celulares */
+
+@media (max-width: 600px) {
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .seccion-tabla {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
+    }
+}

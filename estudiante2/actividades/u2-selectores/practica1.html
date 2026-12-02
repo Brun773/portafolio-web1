@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Selectores CSS y tabla de poemas</title>
+        <style>
+            table{
+                background-color: peru;
+            }
+            input{
+                color: rebeccapurple;
+                background-color: aquamarine;
+            }
+            #titulo1{
+                background-color: darkgreen;
+                color:blueviolet;
+            }
+            #titulo2{
+                background-color: darkorange;
+                color: white;
+            }
+            #poema1{
+                
+                color: white;
+            }
+            #selector1{
+                color: white;
+            }
+            /*selector por clase*/
+            /*se define con un punto (.)*/
+            .noche{
+                color:bisque;
+            }
+            .clase{
+                color:lightblue;
+            }
+           
+
+        </style>
+       
+
+    <link rel="stylesheet" href="complemento.css"></head>
+    <body><main><a href="../../index.html">← Volver al portafolio</a>
+        <h2 style ="color:  blue; background-color: aqua" >Incluyendo CSS al HTML</h2>
+        <h3 style = "color: white; background-color: blue;">Tabla de poemas</h3>
+        <table border="1">
+            <tr>
+                <td id="titulo1">
+                    POEMA
+                </td>
+                <td id="titulo2">SELECTOR</td>
+            </tr>
+            <tr>
+                <td id="poema1">
+                    Todavía tengo casi todos mis dientes
+                    casi todos mis cabellos y poquísimas canas
+                    puedo hacer y deshacer el amor
+                    trepar una escalera de dos en dos
+                    y correr cuarenta metros detrás del ómnibus
+                    o sea que no debería sentirme viejo
+                    pero el grave problema es que antes
+                    no me fijaba en estos detalles.
+                </td>
+                <td id="selector1">
+                    Selector por id (poema1)
+                </td>
+            </tr>
+            <tr>
+                <td class="noche">
+                    En las noches claras,
+                    resuelvo el problema de la soledad del ser.
+                    Invito a la luna y con mi sombra somos tres.
+                </td>
+                <td class="clase">
+                    Selector por clase (noches)
+                </td>
+            </tr>
+
+        </table><br>
+        <table border="1">
+            <tr>
+                <td>
+                    1
+                </td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>
+                   1 
+                </td>
+                <td>2</td>
+            </tr>
+</table><h3>Selector por etiqueta: campos input</h3>    <input aria-label="Primer ejemplo" type="text" value="texto ejemplo"><br>
+    <input aria-label="Segundo ejemplo" type="text" value="otro input"><br>
+  
+
+  <!-- Formulario -->
+<form><label for="campo-nombre">Autor del ejercicio</label><br>
+    
+    <input type="text" id="campo-nombre" value="Bruno Almendras"><br><br>
+
+    
+    <label for="fecha">Fecha</label><br><input id="fecha" type="date" class="campo-fecha"><br><br>
+
+   
+    <label for="poema">Tu poema</label><br><textarea id="poema" rows="4" cols="30">Escribe tu poema aquí...</textarea>
+</form>
+   
+
+    <aside class="nota"><h3>¿Qué selector se aplica?</h3><ul><li><code>table</code> selecciona todas las tablas.</li><li><code>#poema1</code> selecciona el elemento con ese identificador.</li><li><code>.noche</code> selecciona los elementos de esa clase.</li></ul></aside></main></body>
+</html>
+
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Aroma | Selectores del DOM</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f6f1e9;
+      color: #34291f;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 45px 20px;
+      background: #35271e;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 { margin: 0; font-size: 40px; }
+    header p { color: #e6d4bd; }
+
+    main {
+      max-width: 950px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 22px;
+      padding: 25px;
+      background: white;
+      border: 1px solid #e7ddd0;
+      border-radius: 16px;
+    }
+
+    h2 { margin-top: 0; }
+
+    .selector {
+      color: #986321;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .productos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .producto {
+      flex: 1 1 180px;
+      padding: 18px;
+      border: 2px solid #e7ddd0;
+      border-radius: 12px;
+    }
+
+    .producto h3 { margin-top: 0; }
+
+    .destacado {
+      background: #fff2cc;
+      border-color: #bb842b;
+    }
+
+    button {
+      padding: 11px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #70472c;
+      color: white;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    button:hover { background: #51321f; }
+
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid #bc8a36;
+      outline-offset: 4px;
+    }
+
+    fieldset {
+      margin-bottom: 18px;
+      border: 1px solid #d7c7b5;
+      border-radius: 8px;
+    }
+
+    label {
+      display: inline-block;
+      margin: 8px 18px 8px 0;
+      cursor: pointer;
+    }
+
+    .resultado {
+      min-height: 26px;
+      font-weight: bold;
+      color: #695025;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      color: #716354;
+    }
+  </style>
+
+  <!-- defer permite ejecutar el JS después de analizar el HTML. -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Café Aroma</h1>
+    <p>Un café, cuatro formas de seleccionar elementos del DOM.</p>
+  </header>
+
+  <main>
+    <section>
+      <span class="selector">01 · getElementById</span>
+      <h2>Bienvenido a nuestra cafetería</h2>
+
+      <p id="mensaje">Descubre tu próximo café favorito.</p>
+      <button id="btnMensaje" type="button">
+        Ver mensaje del día
+      </button>
+    </section>
+
+    <section>
+      <span class="selector">02 · getElementsByClassName</span>
+      <h2>Nuestra carta</h2>
+
+      <div class="productos">
+        <article class="producto">
+          <h3>Espresso</h3>
+          <p>Café intenso y aromático.</p>
+          <strong>Bs 12</strong>
+        </article>
+
+        <article class="producto">
+          <h3>Capuchino</h3>
+          <p>Café con leche y espuma.</p>
+          <strong>Bs 18</strong>
+        </article>
+
+        <article class="producto">
+          <h3>Mocaccino</h3>
+          <p>Café, leche y chocolate.</p>
+          <strong>Bs 20</strong>
+        </article>
+      </div>
+
+      <button id="btnDestacar" type="button" aria-pressed="false">
+        Destacar productos
+      </button>
+      <p id="resultadoClases" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <span class="selector">03 · getElementsByTagName</span>
+      <h2>Beneficios de visitarnos</h2>
+
+      <ul id="beneficios">
+        <li>Café recién preparado.</li>
+        <li>Ambiente tranquilo para estudiar.</li>
+        <li>Atención personalizada.</li>
+      </ul>
+
+      <button id="btnContar" type="button">
+        Contar beneficios
+      </button>
+      <p id="resultadoEtiquetas" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <span class="selector">04 · getElementsByName</span>
+      <h2>Personaliza tu bebida</h2>
+
+      <fieldset>
+        <legend>Elige un tamaño</legend>
+
+        <label>
+          <input type="radio" name="tamano" value="Pequeño">
+          Pequeño
+        </label>
+
+        <label>
+          <input type="radio" name="tamano" value="Mediano">
+          Mediano
+        </label>
+
+        <label>
+          <input type="radio" name="tamano" value="Grande">
+          Grande
+        </label>
+      </fieldset>
+
+      <button id="btnPedido" type="button">
+        Confirmar tamaño
+      </button>
+      <p id="resultadoPedido" class="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>U4 · Más selectores · Ejemplo práctico con JavaScript</footer>
+</body>
+</html>
