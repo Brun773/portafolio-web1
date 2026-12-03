@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/estilos.css">
   <script src="../assets/js/portafolio.js" defer></script>
-</head>
+<style>.tema{margin-block:2rem}.tema>h3{margin-block:0 1rem}.tema:has(.proyecto):not(:has(.proyecto:not([hidden]))){display:none}.detalle h4{font:clamp(1.5rem,2.8vw,2.15rem)/1.1 Georgia,serif}</style></head>
 <body>
   <a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
   <header class="barra"><nav class="container marco navline" aria-label="Principal">
@@ -17,25 +17,113 @@
   <main id="contenido">
     <section class="mast"><div class="container marco intro"><a class="regreso" href="../index.html">← Portafolio del grupo</a>
       <p class="label">Estudiante 1</p><h1>Gino Nelson<br><em>García Huanacota</em></h1>
-      <p class="leadline">Estudio Ingeniería en Sistemas en Univalle. Aquí reuní mis prácticas de diseño web y programación con JavaScript.</p>
+      <p class="leadline">Estudio Ingeniería en Sistemas en Univalle. Aquí reuní mis páginas web, formularios, infografías y trabajos de investigación del semestre.</p>
     </div></section>
     <section class="container marco bloque" aria-labelledby="actividades"><div class="cabecera">
       <h2 id="actividades">Mis actividades</h2>
       <label id="filtro" hidden>Buscar actividad <input id="buscar" class="form-control" type="search" placeholder="Título o tecnología"></label>
-    </div><div class="catalogo">
-        <article class="proyecto">
-          <a class="miniatura" href="actividades/streetlab/index.html" aria-label="Abrir Streetlab"><img src="img/streetlab.png" width="1280" height="800" alt="Captura de la página de inicio de Streetlab"></a>
-          <div class="detalle"><p class="label">Diseño y maquetación</p><h3>Streetlab</h3><p>Catálogo de indumentaria urbana organizado en colecciones. Usé HTML y CSS para diseñar la portada, las tarjetas de productos y la navegación entre secciones.</p>
-            <a class="accion" href="actividades/streetlab/index.html">Ver actividad <span aria-hidden="true">↗</span></a>
+    </div><section class="tema"><h3>HTML y formularios</h3><div class="catalogo">        <article class="proyecto">
+          <a class="miniatura" href="actividades/primer-html/index.html" aria-label="Abrir Mi primera página HTML"><img loading="lazy" width="1280" height="800" src="img/primer-html.jpg" alt="Vista previa de Mi primera página HTML"></a>
+          <div class="detalle"><p class="label">HTML · Estructura</p><h4>Mi primera página HTML</h4>
+            <p>Párrafos, títulos de tres niveles, listas, imágenes e hipervínculos en una primera página personal.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/primer-html/index.html">Ver actividad ↗</a></div>
           </div>
         </article>
         <article class="proyecto">
+          <a class="miniatura" href="actividades/tabla-formulario/index.html" aria-label="Abrir Tablas y formularios"><img loading="lazy" width="1280" height="800" src="img/tabla-formulario.jpg" alt="Vista previa de Tablas y formularios"></a>
+          <div class="detalle"><p class="label">HTML · Formularios</p><h4>Tablas y formularios</h4>
+            <p>Tabla de tres por tres y formulario de práctica con campos de texto, fecha, color y selección.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/tabla-formulario/index.html">Ver actividad ↗</a></div>
+          </div>
+        </article></div></section>
+<section class="tema"><h3>Diseño con CSS</h3><div class="catalogo">        <article class="proyecto">
+          <a class="miniatura" href="actividades/modelo-caja/index.html" aria-label="Abrir Modelo de caja"><img loading="lazy" width="1280" height="800" src="img/modelo-caja.jpg" alt="Vista previa de Modelo de caja"></a>
+          <div class="detalle"><p class="label">CSS · Diseño</p><h4>Modelo de caja</h4>
+            <p>Ejemplos de margen, borde, relleno y ancho aplicados a párrafos, listas, encabezados e imágenes.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/modelo-caja/index.html">Ver actividad ↗</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/css-externo/index.html" aria-label="Abrir Botas de boxeo con CSS externo"><img loading="lazy" width="1280" height="800" src="img/css-externo.jpg" alt="Vista previa de Botas de boxeo con CSS externo"></a>
+          <div class="detalle"><p class="label">CSS · Selectores</p><h4>Botas de boxeo con CSS externo</h4>
+            <p>Comparación de cinco modelos de botas mediante una tabla, clases e identificadores.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/css-externo/index.html">Ver actividad ↗</a></div>
+          </div>
+        </article>
+<article class="proyecto">
+          <a class="miniatura" href="actividades/streetlab/index.html" aria-label="Abrir Streetlab"><img src="img/streetlab.png" width="1280" height="800" alt="Captura de la página de inicio de Streetlab"></a>
+          <div class="detalle"><p class="label">Diseño y maquetación</p><h4>Streetlab</h4><p>Catálogo de indumentaria urbana organizado en colecciones. Usé HTML y CSS para diseñar la portada, las tarjetas de productos y la navegación entre secciones.</p>
+            <a class="accion" href="actividades/streetlab/index.html">Ver actividad <span aria-hidden="true">↗</span></a>
+          </div>
+        </article></div></section>
+<section class="tema"><h3>Bootstrap</h3><div class="catalogo">        <article class="proyecto">
+          <a class="miniatura" href="documentos/bootstrap-instalacion.pdf" aria-label="Abrir Bootstrap por CDN y descarga"><img loading="lazy" width="1280" height="800" src="img/bootstrap-instalacion.jpg" alt="Vista previa de Bootstrap por CDN y descarga"></a>
+          <div class="detalle"><p class="label">Bootstrap · Infografía</p><h4>Bootstrap por CDN y descarga</h4>
+            <p>Dos formas de incorporar Bootstrap a un proyecto web.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="documentos/bootstrap-instalacion.pdf">Abrir PDF ↗</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="documentos/bootstrap-grillas.pdf" aria-label="Abrir Responsividad y grillas"><img loading="lazy" width="1280" height="800" src="img/bootstrap-grillas.jpg" alt="Vista previa de Responsividad y grillas"></a>
+          <div class="detalle"><p class="label">Bootstrap · Infografía</p><h4>Responsividad y grillas</h4>
+            <p>Distribución de columnas y adaptación del contenido al tamaño de la pantalla.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="documentos/bootstrap-grillas.pdf">Abrir PDF ↗</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="documentos/bootstrap-componentes.pdf" aria-label="Abrir Componentes de Bootstrap"><img loading="lazy" width="1280" height="800" src="img/bootstrap-componentes.jpg" alt="Vista previa de Componentes de Bootstrap"></a>
+          <div class="detalle"><p class="label">Bootstrap · Infografía</p><h4>Componentes de Bootstrap</h4>
+            <p>Selección de componentes de interfaz que se pueden reutilizar en una página.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="documentos/bootstrap-componentes.pdf">Abrir PDF ↗</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="documentos/bootstrap-sitios.pdf" aria-label="Abrir Bootstrap en sitios reales"><img loading="lazy" width="1280" height="800" src="img/bootstrap-sitios.jpg" alt="Vista previa de Bootstrap en sitios reales"></a>
+          <div class="detalle"><p class="label">Bootstrap · Infografía</p><h4>Bootstrap en sitios reales</h4>
+            <p>Ejemplos de aplicación de Bootstrap en el diseño de sitios web.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="documentos/bootstrap-sitios.pdf">Abrir PDF ↗</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/bootstrap-tarjetas/index.html" aria-label="Abrir Tarjetas de botas Nike"><img loading="lazy" width="1280" height="800" src="img/bootstrap-tarjetas.jpg" alt="Vista previa de Tarjetas de botas Nike"></a>
+          <div class="detalle"><p class="label">Bootstrap · Grilla y tarjetas</p><h4>Tarjetas de botas Nike</h4>
+            <p>Una grilla adaptable distribuye tres modelos de botas de boxeo en tarjetas con botones y descripciones.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/bootstrap-tarjetas/index.html">Ver actividad ↗</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/mundo-boxeo/index.html" aria-label="Abrir El mundo del boxeo"><img loading="lazy" width="1280" height="800" src="img/mundo-boxeo.jpg" alt="Vista previa de El mundo del boxeo"></a>
+          <div class="detalle"><p class="label">Bootstrap · Sitio web</p><h4>El mundo del boxeo</h4>
+            <p>Galería de boxeo, historia del deporte, navegación adaptable y formulario de contacto con validación en JavaScript.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/mundo-boxeo/index.html">Ver actividad ↗</a><a href="actividades/mundo-boxeo/bootstrap.rar" download>Descargar RAR</a></div>
+          </div>
+        </article></div></section>
+<section class="tema"><h3>JavaScript y servicios web</h3><div class="catalogo"><article class="proyecto">
           <a class="miniatura" href="actividades/perfil-profesional/index.html" aria-label="Abrir Perfil profesional de Mark Zuckerberg"><img src="img/perfil-profesional.png" width="1280" height="800" alt="Captura de la página de inicio de Perfil profesional de Mark Zuckerberg"></a>
-          <div class="detalle"><p class="label">Unidad 4 · JavaScript y DOM</p><h3>Perfil profesional de Mark Zuckerberg</h3><p>Biografía de seis páginas con Bootstrap. Los botones permiten cambiar textos y estilos, modificar una imagen y agregar elementos a una lista con JavaScript.</p>
+          <div class="detalle"><p class="label">Unidad 4 · JavaScript y DOM</p><h4>Perfil profesional de Mark Zuckerberg</h4><p>Biografía de seis páginas con Bootstrap. Los botones permiten cambiar textos y estilos, modificar una imagen y agregar elementos a una lista con JavaScript.</p>
             <a class="accion" href="actividades/perfil-profesional/index.html">Ver actividad <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-    </div><p id="resultado" role="status" class="mt-3"></p></section></main>
+        <article class="proyecto">
+          <a class="miniatura" href="documentos/consumo-apis.pdf" aria-label="Abrir Consumo de APIs"><img loading="lazy" width="1280" height="800" src="img/consumo-apis.jpg" alt="Vista previa de Consumo de APIs"></a>
+          <div class="detalle"><p class="label">Servicios web · Mapas mentales</p><h4>Consumo de APIs</h4>
+            <p>Mapas mentales sobre el consumo de APIs y el intercambio de datos entre aplicaciones.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="documentos/consumo-apis.pdf">Abrir PDF ↗</a></div>
+          </div>
+        </article></div></section>
+<section class="tema"><h3>Investigaciones</h3><div class="catalogo">        <article class="proyecto">
+          <a class="miniatura" href="actividades/paginas-web/index.html" aria-label="Abrir Páginas web y direcciones IP"><img loading="lazy" width="1280" height="800" src="img/paginas-web.jpg" alt="Vista previa de Páginas web y direcciones IP"></a>
+          <div class="detalle"><p class="label">Web · Investigación</p><h4>Páginas web y direcciones IP</h4>
+            <p>Recopilación de dominios y direcciones IP con capturas de los sitios consultados.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/paginas-web/index.html">Leer trabajo ↗</a><a href="actividades/paginas-web/trabajo.docx" download>Descargar Word</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/lenguajes-backend/index.html" aria-label="Abrir Lenguajes de backend"><img loading="lazy" width="1280" height="800" src="img/lenguajes-backend.jpg" alt="Vista previa de Lenguajes de backend"></a>
+          <div class="detalle"><p class="label">Desarrollo web · Investigación</p><h4>Lenguajes de backend</h4>
+            <p>Características, ventajas, desventajas y ejemplos de código de lenguajes usados en el servidor.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/lenguajes-backend/index.html">Leer trabajo ↗</a><a href="actividades/lenguajes-backend/trabajo.docx" download>Descargar Word</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/servidor-vpn/index.html" aria-label="Abrir Servidor VPN"><img loading="lazy" width="1280" height="800" src="img/servidor-vpn.jpg" alt="Vista previa de Servidor VPN"></a>
+          <div class="detalle"><p class="label">Redes · Investigación</p><h4>Servidor VPN</h4>
+            <p>Trabajo de Roger Trujillo Cortina y Nelson García sobre el túnel cifrado, los protocolos y los usos de una VPN.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/servidor-vpn/index.html">Leer trabajo ↗</a><a href="actividades/servidor-vpn/trabajo.docx" download>Descargar Word</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="miniatura" href="actividades/investigacion-git/index.html" aria-label="Abrir Alternativas a Git y GitHub"><img loading="lazy" width="1280" height="800" src="img/investigacion-git.jpg" alt="Vista previa de Alternativas a Git y GitHub"></a>
+          <div class="detalle"><p class="label">Control de versiones · Investigación</p><h4>Alternativas a Git y GitHub</h4>
+            <p>Comparación de herramientas de control de versiones y plataformas de alojamiento, con capturas de registro e instalación.</p><div class="d-flex flex-wrap gap-3 mt-auto"><a class="accion" href="actividades/investigacion-git/index.html">Leer trabajo ↗</a><a href="actividades/investigacion-git/trabajo.docx" download>Descargar Word</a></div>
+          </div>
+        </article></div></section><p id="resultado" role="status" class="mt-3"></p><p class="mt-4"><a href="documentos/enunciado-proyecto.pdf">Enunciado del proyecto (PDF)</a> · <a href="documentos/practicas-html-originales.zip" download>Descargar prácticas HTML originales</a></p></section></main>
   <footer><div class="container marco foot"><span>Ingeniería en Sistemas · Univalle</span><span>Gestión 02/2026</span></div></footer>
 </body>
 </html>

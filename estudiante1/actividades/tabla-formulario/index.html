@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas y formularios</title>
+</head>
+<body>
+    <!--tabls, tabla , tr (fila) td (celda)-->
+    <h2>Ejemplos tablas y formularios</h2>
+    <table border= "1">
+        <!--crear fila-->
+        <tr>
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+        </tr>
+        <tr>
+            <td>D</td>
+            <td>E</td>
+            <td>F</td>
+        </tr>
+        <tr>
+            <td>G</td>
+            <td>H</td>
+            <td>I</td>
+        </tr>
+        </table>
+        <!--formulario-->
+        <!--action: define como se envia la informacion-->
+        <!--method:definir que metodo utilizar para enviar la informacion-->
+        <form id="registro">
+        <label for="">registro</label><br>
+        <input type="text"><br>
+        <label for="">hoja de vida</label><br>
+        <textarea name="" id=""></textarea><br>
+        <label for="">universidad</label><br>
+        <select name ="" id="">
+            <option value="">univalle</option>
+            <option value="">U. evangelica</option>
+            <option value="">upsa</option>
+        </select><br><br>
+
+
+        <!--TIPOS DE INPUTS-->
+<label for="">Digite su contraseña:</label><br>
+        <input type="password"><br>
+        <label for="">Escriba su correo:</label><br>
+        <input type="email"><br>
+        <label for="">Digite solo numeros:</label><br>
+       <input type="number"><br>        
+        <label for="">Digite tel:</label><br>
+        <input type="tel"><br>
+        <label for="">Escriba url:</label><br>
+        <input type="url"><br>
+        <label for="">Digite tipo search:</label><br>
+        <input type="search"><br>
+        <label for="">Digite la fecha:</label><br>
+        <input type="date"><br>
+        <label for="">Escrba la hora:</label><br>
+        <input type="time"><br>
+        <label for="">Digite la fecha y hora local:</label><br>
+        <input type="datetime-local"><br>
+        <label for="">Escriba el mes:</label><br>
+        <input type="month"><br>
+        <label for="">Escriba la semana:</label><br>
+        <input type="week"><br>  
+        <label for="">Escriba la radio:</label><br>
+        <input type="radio"><br>
+        <label for="">Escriba el numero binario:</label><br>
+        <input type="checkbox"><br>
+        <label for="">Adjunte el archvo:</label><br>
+        <input type="file"><br>
+        <label for="">Seleccione el color:</label><br>
+        <input type="color"><br>
+        <label for="">Seleccione el rango:</label><br>
+        <input type="range"><br>
+        <label for="">Seleccione el elemento a ocultar:</label><br>
+        <input type="hidden"><br>
+        <label for="">Seleccione el boton de submit:</label><br>
+        <input type="submit"><br>
+        <label for="">Seleccione el reset:</label><br>
+        <input type="reset"><br>
+        <label for="">Seleccione el boton:</label><br>
+        <input type="button"><br>
+        <label for="">Adjunte la imagen:</label><br>
+        <input type="image"><br>
+ 
+        <label for="">Digite su contraseña</label><br>
+        <input type="password"><br>
+        <label for="">escriba su correo</label><br>
+        <input type="email">
+
+        <input type="reset" value="nuevo registro">
+        <input type="submit" value="enviar datos">
+<p id="estado" role="status"></p></form><script>const form=document.querySelector("#registro"); const estado=document.querySelector("#estado"); form.addEventListener("submit",event=>{event.preventDefault();estado.textContent="Práctica completada. Los datos se quedan en esta página.";});form.addEventListener("reset",()=>{estado.textContent="";});</script></body>
+
+</html>

@@ -1,0 +1,165 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lenguajes de backend</title><link rel="stylesheet" href="../lecturas.css"></head><body><main><a href="../../index.html">← Mis actividades</a><h1>Lenguajes de backend</h1><p><a href="trabajo.docx" download>Descargar en Word</a></p><p>LENGUAJES BACKEND</p>
+<p><strong>1. Ruby</strong></p>
+<p><strong>Características:</strong> Es un lenguaje interpretado, de tipado dinámico y puramente orientado a objetos (todo en él es un objeto, incluidos los tipos primitivos). Se hizo extremadamente popular en el desarrollo web gracias a su framework Ruby on Rails, bajo la filosofía de &quot;convención sobre configuración&quot;.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Su sintaxis es muy limpia, elegante y cercana al lenguaje natural, lo que acelera el desarrollo.</p>
+<p>Gran cantidad de gemas (librerías) disponibles que resuelven problemas comunes rápidamente.</p>
+<p>Excelente para prototipado rápido y startups.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Su rendimiento y velocidad de ejecución son menores en comparación con lenguajes compilados como C++ o Java.</p>
+<p>El consumo de memoria suele ser alto.</p>
+<p><strong>Ejemplo:</strong></p>
+<p>Ruby</p>
+<p>require &#x27;sinatra</p>
+<p>get &#x27;/&#x27; do</p>
+<p>  &#x27;¡Hola mundo desde Ruby con Sinatra!&#x27;</p>
+<p>end</p>
+<p><strong>2. JavaScript</strong></p>
+<p><strong>Características:</strong> Aunque históricamente nació para el navegador (frontend), con la llegada de <strong>Node.js</strong> se convirtió en un potente lenguaje de backend. Es multipropósito, interpretado, orientado a eventos y de tipado dinámico/débil.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Permite usar el mismo lenguaje tanto en el cliente como en el servidor.</p>
+<p>Su arquitectura asíncrona y no bloqueante lo hace sumamente rápido para manejar múltiples peticiones simultáneas (I/O intensivo).</p>
+<p>Posee el ecosistema de paquetes más grande del mundo .</p>
+<p><strong>Desventajas:</strong></p>
+<p>Al ser de tipado dinámico, es propenso a ciertos errores en tiempo de ejecución que se solucionarían con tipado estricto (aunque TypeScript ayuda a mitigar esto).</p>
+<p>El modelo de concurrencia basado en un solo hilo puede sufrir con tareas pesadas de procesamiento de CPU.</p>
+<p><strong>Ejemplo:</strong></p>
+<p>JavaScript</p>
+<p>const express = require(&#x27;express&#x27;);</p>
+<p>const app = express();</p>
+<p>app.get(&#x27;/&#x27;, (req, res) =&gt; {</p>
+<p>  res.send(&#x27;¡Hola mundo desde Node.js con Express!&#x27;);</p>
+<p>});</p>
+<p>app.listen(3000, () =&gt; console.log(&#x27;Servidor corriendo en puerto 3000&#x27;));</p>
+<p><strong>3. C++</strong></p>
+<p><strong>Características:</strong> Es una extensión orientada a objetos del lenguaje C. Es de tipado estático, compilado y ofrece un control de bajo nivel sobre los recursos del sistema y la memoria. Aunque no es el más común para web tradicional, se usa intensivamente en backends de alto rendimiento (motores de juegos, servidores web de ultra baja latencia, streaming).</p>
+<p><strong>Ventajas:</strong></p>
+<p>Velocidad de ejecución y rendimiento excepcionales.</p>
+<p>Control absoluto sobre la gestión de memoria y optimización de hardware.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Curva de aprendizaje muy pronunciada y compleja.</p>
+<p>No cuenta con recolector de basura automático nativo estándar, lo que puede derivar en fugas de memoria si el código no se escribe con cuidado.</p>
+<p><strong>Ejemplo:</strong></p>
+<p>C++</p>
+<p>#define CROW_MAIN</p>
+<p>#include &quot;crow.h&quot;</p>
+<p>int main() {</p>
+<p>    crow::SimpleApp app;</p>
+<p>    CROW_ROUTE(app, &quot;/&quot;)([](){</p>
+<p>        return &quot;¡Hola mundo desde C++!&quot;;</p>
+<p>    });</p>
+<p>    app.port(18080).run();</p>
+<p>}</p>
+<p><strong>4. C#</strong></p>
+<p><strong>Características:</strong> Desarrollado por Microsoft, es un lenguaje moderno, de tipado estático, orientado a objetos y componentes, que corre sobre la plataforma .NET. Es muy robusto para crear aplicaciones empresariales y servicios web escalables.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Excelente rendimiento y soporte empresarial directo de Microsoft.</p>
+<p>Gran integración con entornos de desarrollo potentes como Visual Studio.</p>
+<p>Tipado seguro y un ecosistema muy bien documentado.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Aunque hoy en día es multiplataforma gracias a .NET Core, históricamente estuvo muy ligado al ecosistema de Windows.</p>
+<p>Puede resultar pesado para proyectos pequeños o despliegues muy simples.</p>
+<p><strong>Ejemplo:</strong></p>
+<p>C#</p>
+<p>var builder = WebApplication.CreateBuilder(args);</p>
+<p>var app = builder.Build();</p>
+<p>app.MapGet(&quot;/&quot;, () =&gt; &quot;¡Hola mundo desde C# con ASP.NET Core!&quot;);</p>
+<p>app.Run();</p>
+<p><strong>5. Perl </strong></p>
+<p><strong>Características:</strong> Lenguaje de programación interpretado, clásico, conocido por su gran potencia en el procesamiento de cadenas de texto y expresiones regulares. Históricamente fue uno de los pilares del desarrollo web en los inicios de internet (scripts CGI).</p>
+<p><strong>Ventajas:</strong></p>
+<p>Extremadamente flexible y con una sintaxis muy expresiva.</p>
+<p>Repositorio CPAN muy completo con módulos para casi cualquier tarea.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Sintaxis considerada críptica y difícil de leer, lo que dificulta el mantenimiento.</p>
+<p>Ha perdido terreno frente a opciones más modernas como Python o Node.js en el desarrollo web actual.</p>
+<p><strong>Ejemplo </strong><strong>:</strong></p>
+<p>Perl</p>
+<p>use Mojolicious::Lite;</p>
+<p>get &#x27;/&#x27; =&gt; {text =&gt; &#x27;¡Hola mundo desde Perl!&#x27;};</p>
+<p>app-&gt;start;</p>
+<p><strong>6. Scala</strong></p>
+<p><strong>Características:</strong> Combina la programación orientada a objetos y la programación funcional en un solo lenguaje conciso. Corre sobre la Máquina Virtual de Java (JVM), lo que le permite interactuar directamente con código Java.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Excelente para procesar grandes volúmenes de datos y sistemas distribuidos altamente concurrentes</p>
+<p>Reduce drásticamente la cantidad de líneas de código en comparación con Java puro.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Curva de aprendizaje alta debido a su complejidad teórica y funcional.</p>
+<p>Los tiempos de compilación pueden ser lentos.</p>
+<p><strong>Ejemplo de código:</strong></p>
+<p>Scala</p>
+<p>import cats.effect._</p>
+<p>import org.http4s._</p>
+<p>import org.http4s.dsl.io._</p>
+<p>import org.http4s.ember.server.EmberServerBuilder</p>
+<p>object Main extends IOApp {</p>
+<p>  val service = HttpRoutes.of[IO] {</p>
+<p>    case GET -&gt; Root =&gt; Ok(&quot;¡Hola mundo desde Scala!&quot;)</p>
+<p>  }.orNotFound</p>
+<p>  override def run(args: List[String]): IO[ExitCode] =</p>
+<p>    EmberServerBuilder.default[IO].withHttpApp(service).build.use(_ =&gt; IO.never).as(ExitCode.Success)</p>
+<p>}</p>
+<p><strong>7. </strong><strong>Kotlin</strong></p>
+<p><strong>Características:</strong> Lenguaje moderno, de tipado estático, totalmente interoperable con Java y respaldado por Google. Aunque destaca enormemente en el desarrollo de aplicaciones móviles (Android), cada vez gana más fuerza en el backend gracias a frameworks como Ktor y Spring Boot.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Soluciona muchos de los &quot;defectos&quot; de diseño de Java.</p>
+<p>Código mucho más limpio, conciso y expresivo.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Su comunidad de backend es más pequeña que la de Java o Node.js, por lo que hay menos documentación específica web.</p>
+<p>La velocidad de compilación a veces puede demorar.</p>
+<p><strong>Ejemplo de código (con </strong><strong>Ktor</strong><strong>):</strong></p>
+<p>Kotlin</p>
+<p>fun main() {</p>
+<p>    embeddedServer(Netty, port = 8080) {</p>
+<p>        routing {</p>
+<p>            get(&quot;/&quot;) {</p>
+<p>                call.respondText(&quot;¡Hola mundo desde Kotlin con Ktor!&quot;)</p>
+<p>            }</p>
+<p>        }</p>
+<p>    }.start(wait = true)</p>
+<p>}</p>
+<p><strong>8. Java</strong></p>
+<p><strong>Características:</strong> Clásico, robusto, orientado a objetos, fuertemente tipado y multiplataforma bajo el lema &quot;escribe una vez, corre en cualquier lugar&quot; gracias a la JVM. Es un estándar de la industria para sistemas corporativos, bancarios y de gran escala.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Estabilidad, seguridad y rendimiento excepcionales a gran escala.</p>
+<p>Una comunidad gigantesca y décadas de librerías maduras (Spring Framework).</p>
+<p><strong>Desventajas:</strong></p>
+<p>Sintaxis muy verbosa (requiere escribir más líneas de código para tareas simples).</p>
+<p>Consumo de memoria elevado al iniciar las aplicaciones.</p>
+<p><strong>Ejemplo de código:</strong></p>
+<p>Java</p>
+<p>@RestController</p>
+<p>public class HelloController {</p>
+<p>    @GetMapping(&quot;/&quot;)</p>
+<p>    public String index() {</p>
+<p>        return &quot;¡Hola mundo desde Java con Spring Boot!&quot;;</p>
+<p>    }</p>
+<p>}</p>
+<p><strong>9. PHP</strong></p>
+<p><strong>Características:</strong> Lenguaje interpretado diseñado específicamente originalmente para el desarrollo web de backend. Impulsa a la mayor parte de internet gracias a sistemas de gestión de contenidos como WordPress y frameworks robustos como Laravel o Symfony.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Muy fácil de desplegar en casi cualquier hosting web económico y económico.</p>
+<p>Laravel ofrece una elegancia y velocidad de desarrollo increíblemente alta para APIs y aplicaciones web.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Históricamente arrastra mala fama por inconsistencias en el diseño de sus funciones antiguas (aunque las versiones recientes de PHP 8+ son muy potentes y limpias).</p>
+<p><strong>Ejemplo:</strong></p>
+<p>PHP</p>
+<p>&lt;?php</p>
+<p>echo &quot;¡Hola mundo desde PHP!&quot;;</p>
+<p>?&gt;</p>
+<p><strong>10. Python</strong></p>
+<p><strong>Características:</strong> Lenguaje interpretado, de tipado dinámico, famoso por su legibilidad casi idéntica al inglés. En el backend es sumamente popular gracias a frameworks potentes, rápidos y amigables como Django y FastAPI.</p>
+<p><strong>Ventajas:</strong></p>
+<p>Su curva de aprendizaje es de las más sencillas del mundo, ideal para estudiantes.</p>
+<p>Es el rey indiscutible para proyectos que combinan backend con Inteligencia Artificial, Ciencia de Datos y Machine Learning.</p>
+<p><strong>Desventajas:</strong></p>
+<p>Al ser un lenguaje interpretado, su velocidad de ejecución pura es menor que la de lenguajes compilados como C++ o Java.</p>
+<p>El uso del GIL (Global Interpreter Lock) puede limitar la concurrencia real en un solo proceso.</p>
+<p><strong>Ejemplo de código (con </strong><strong>FastAPI</strong><strong>):</strong></p>
+<p>Python</p>
+<p>from fastapi import FastAPI</p>
+<p>app = FastAPI()</p>
+<p>@app.get(&quot;/&quot;)</p>
+<p>def read_root():</p>
+<p>  return {&quot;mensaje&quot;: &quot;¡Hola mundo desde Python con FastAPI!&quot;}</p>
+</main></body></html>
